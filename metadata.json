@@ -1,0 +1,6 @@
+{
+  "name": "Ôn thi Lịch sử Đảng CSVN (SP1039)",
+  "description": "Ứng dụng ôn tập 21 chuẩn đầu ra và luyện đề trắc nghiệm 50 câu từ ngân hàng 280 câu hỏi môn Lịch sử Đảng Cộng sản Việt Nam (SP1039).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", "Inter", system-ui, sans-serif;
+  --color-paper: #F8F7F4;
+  --color-crimson: #991B1B;
+  --color-crimsonDark: #7F1D1D;
+  --color-amberGold: #B45309;
+  --color-emeraldDeep: #0F766E;
+  --color-cobalt: #1D4ED8;
+}
+
+body {
+  background-color: #F8F7F4;
+  color: #1F2937;
+  font-family: "Be Vietnam Pro", "Inter", system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F2EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+.fade-in {
+  animation: fadeIn 0.22s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
